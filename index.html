@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Rivera - Senior Frontend Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-color-scheme="dark">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header with Glassmorphism -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <span class="logo-text">AR</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Split-Screen Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">Senior</span>
+                        <span class="title-line title-accent">Frontend</span>
+                        <span class="title-line">Engineer</span>
+                    </h1>
+                    <p class="hero-subtitle">Crafting exceptional digital experiences with cutting-edge web technologies</p>
+                    <div class="hero-meta">
+                        <span class="meta-item">San Francisco, CA</span>
+                        <span class="meta-separator">•</span>
+                        <span class="meta-item">Available for new opportunities</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#work" class="btn btn--primary">View My Work</a>
+                        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="project-showcase">
+                    <div class="showcase-item active" data-project="0">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=600&fit=crop&auto=format" alt="Design System Architecture">
+                        <div class="showcase-overlay">
+                            <h3>Design System Architecture</h3>
+                            <p>React • TypeScript • Storybook</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item" data-project="1">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&auto=format" alt="WebGL Data Visualization">
+                        <div class="showcase-overlay">
+                            <h3>WebGL Data Visualization</h3>
+                            <p>Three.js • WebGL • WebAssembly</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item" data-project="2">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=800&fit=crop&auto=format" alt="Progressive Web App">
+                        <div class="showcase-overlay">
+                            <h3>Progressive Web App</h3>
+                            <p>Next.js • Service Workers • PWA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Work Section -->
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Selected Work</h2>
+                <p class="section-subtitle">Recent projects showcasing modern web development practices</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item bento-large" data-color="#00ffff">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=600&fit=crop&auto=format" alt="Design System Architecture" loading="lazy">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Design System Architecture</h3>
+                        <p class="bento-description">Built a comprehensive design system serving 50+ engineers across 8 product teams</p>
+                        <div class="bento-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Storybook</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-item bento-medium" data-color="#8a2be2">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&auto=format" alt="WebGL Data Visualization" loading="lazy">
+                    <div class="bento-content">
+                        <h3 class="bento-title">WebGL Data Visualization</h3>
+                        <p class="bento-description">Real-time 3D data visualization handling 1M+ data points with 60fps performance</p>
+                        <div class="bento-tech">
+                            <span class="tech-tag">Three.js</span>
+                            <span class="tech-tag">WebGL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-item bento-tall" data-color="#ff6b6b">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=800&fit=crop&auto=format" alt="Progressive Web App" loading="lazy">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Progressive Web App</h3>
+                        <p class="bento-description">E-commerce PWA achieving 98 Lighthouse score and 40% faster load times</p>
+                        <div class="bento-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">PWA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-item bento-small" data-color="#50c878">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=400&fit=crop&auto=format" alt="Accessibility Overhaul" loading="lazy">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Accessibility Overhaul</h3>
+                        <p class="bento-description">WCAG 2.1 AA compliance implementation</p>
+                        <div class="bento-tech">
+                            <span class="tech-tag">a11y</span>
+                            <span class="tech-tag">ARIA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-item bento-wide" data-color="#ffd700">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=400&fit=crop&auto=format" alt="Micro-Frontend Architecture" loading="lazy">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Micro-Frontend Architecture</h3>
+                        <p class="bento-description">Implemented module federation for 4 teams with independent deployments</p>
+                        <div class="bento-tech">
+                            <span class="tech-tag">Webpack 5</span>
+                            <span class="tech-tag">Module Federation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-item bento-medium" data-color="#ff4757">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=600&fit=crop&auto=format" alt="Performance Optimization" loading="lazy">
+                    <div class="bento-content">
+                        <h3 class="bento-title">Performance Optimization</h3>
+                        <p class="bento-description">Reduced bundle size by 60% and improved Core Web Vitals</p>
+                        <div class="bento-tech">
+                            <span class="tech-tag">Webpack</span>
+                            <span class="tech-tag">Web Vitals</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modular Skills Cards -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Expertise</h2>
+                <p class="section-subtitle">Specialized in modern web technologies and development practices</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-bg="1">
+                    <div class="skill-header">
+                        <h3 class="skill-title">Frontend Frameworks</h3>
+                        <div class="skill-expand">+</div>
+                    </div>
+                    <div class="skill-preview">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">Next.js</span>
+                    </div>
+                    <div class="skill-details">
+                        <p>Expert-level proficiency in modern JavaScript frameworks with focus on performance and scalability</p>
+                        <div class="skill-list">
+                            <span class="skill-item">React</span>
+                            <span class="skill-item">Vue.js</span>
+                            <span class="skill-item">Svelte</span>
+                            <span class="skill-item">Next.js</span>
+                            <span class="skill-item">Nuxt.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-bg="2">
+                    <div class="skill-header">
+                        <h3 class="skill-title">Web Technologies</h3>
+                        <div class="skill-expand">+</div>
+                    </div>
+                    <div class="skill-preview">
+                        <span class="skill-tag">WebGL</span>
+                        <span class="skill-tag">WebAssembly</span>
+                        <span class="skill-tag">PWA</span>
+                    </div>
+                    <div class="skill-details">
+                        <p>Advanced web platform APIs and emerging technologies for immersive experiences</p>
+                        <div class="skill-list">
+                            <span class="skill-item">WebGL/Three.js</span>
+                            <span class="skill-item">WebAssembly</span>
+                            <span class="skill-item">WebRTC</span>
+                            <span class="skill-item">PWA</span>
+                            <span class="skill-item">Web Components</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-bg="3">
+                    <div class="skill-header">
+                        <h3 class="skill-title">Development Tools</h3>
+                        <div class="skill-expand">+</div>
+                    </div>
+                    <div class="skill-preview">
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Webpack</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                    <div class="skill-details">
+                        <p>Modern development toolchain and DevOps practices for efficient workflows</p>
+                        <div class="skill-list">
+                            <span class="skill-item">TypeScript</span>
+                            <span class="skill-item">Webpack</span>
+                            <span class="skill-item">Vite</span>
+                            <span class="skill-item">Docker</span>
+                            <span class="skill-item">K8s</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-bg="4">
+                    <div class="skill-header">
+                        <h3 class="skill-title">Design Systems</h3>
+                        <div class="skill-expand">+</div>
+                    </div>
+                    <div class="skill-preview">
+                        <span class="skill-tag">Storybook</span>
+                        <span class="skill-tag">Figma API</span>
+                        <span class="skill-tag">Tokens</span>
+                    </div>
+                    <div class="skill-details">
+                        <p>Bridge between design and development with systematic component libraries</p>
+                        <div class="skill-list">
+                            <span class="skill-item">Figma API</span>
+                            <span class="skill-item">Storybook</span>
+                            <span class="skill-item">Design Tokens</span>
+                            <span class="skill-item">Component Architecture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Asymmetric Experience Timeline -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Journey</h2>
+                <p class="section-subtitle">Building scalable frontend architectures across diverse industries</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item timeline-left">
+                    <div class="timeline-content">
+                        <div class="timeline-period">2022 - Present</div>
+                        <h3 class="timeline-role">Senior Frontend Engineer</h3>
+                        <h4 class="timeline-company">TechCorp</h4>
+                        <p class="timeline-description">Lead frontend architecture for enterprise SaaS platform serving 500K+ users. Built design system adopted by 8 engineering teams.</p>
+                        <ul class="timeline-achievements">
+                            <li>40% improvement in development velocity</li>
+                            <li>99.9% uptime achievement</li>
+                            <li>Design system adoption across teams</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item timeline-right">
+                    <div class="timeline-content">
+                        <div class="timeline-period">2020 - 2022</div>
+                        <h3 class="timeline-role">Frontend Engineering Lead</h3>
+                        <h4 class="timeline-company">StartupX</h4>
+                        <p class="timeline-description">First frontend hire, built engineering culture and practices. Scaled team from 1 to 8 engineers while maintaining code quality.</p>
+                        <ul class="timeline-achievements">
+                            <li>Team scaling 8x growth</li>
+                            <li>Technical mentorship program</li>
+                            <li>Architecture foundations established</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item timeline-left">
+                    <div class="timeline-content">
+                        <div class="timeline-period">2018 - 2020</div>
+                        <h3 class="timeline-role">Senior Developer</h3>
+                        <h4 class="timeline-company">DigitalAgency</h4>
+                        <p class="timeline-description">Delivered 25+ client projects using modern web technologies. Specialized in performance optimization and accessibility compliance.</p>
+                        <ul class="timeline-achievements">
+                            <li>25+ successful client projects</li>
+                            <li>Performance optimization expertise</li>
+                            <li>WCAG 2.1 compliance specialist</li>
+                        </ul>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masonry Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Project Gallery</h2>
+                <p class="section-subtitle">Visual showcase of development work and creative solutions</p>
+            </div>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="design-system">Design System</button>
+                <button class="filter-btn" data-filter="webgl">WebGL</button>
+                <button class="filter-btn" data-filter="pwa">PWA</button>
+                <button class="filter-btn" data-filter="react">React</button>
+                <button class="filter-btn" data-filter="a11y">A11y</button>
+                <button class="filter-btn" data-filter="optimization">Optimization</button>
+            </div>
+            <div class="masonry-grid">
+                <div class="masonry-item" data-category="design-system">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=400&h=600&fit=crop&auto=format" alt="Component Library" loading="lazy">
+                    <div class="masonry-overlay">
+                        <h3 class="masonry-title">Component Library</h3>
+                        <p class="masonry-category">Design System</p>
+                    </div>
+                </div>
+                <div class="masonry-item" data-category="webgl">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&auto=format" alt="Data Visualization" loading="lazy">
+                    <div class="masonry-overlay">
+                        <h3 class="masonry-title">Data Visualization</h3>
+                        <p class="masonry-category">WebGL</p>
+                    </div>
+                </div>
+                <div class="masonry-item" data-category="pwa">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=700&fit=crop&auto=format" alt="Mobile Experience" loading="lazy">
+                    <div class="masonry-overlay">
+                        <h3 class="masonry-title">Mobile Experience</h3>
+                        <p class="masonry-category">PWA</p>
+                    </div>
+                </div>
+                <div class="masonry-item" data-category="react">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop&auto=format" alt="Dashboard Interface" loading="lazy">
+                    <div class="masonry-overlay">
+                        <h3 class="masonry-title">Dashboard Interface</h3>
+                        <p class="masonry-category">React</p>
+                    </div>
+                </div>
+                <div class="masonry-item" data-category="a11y">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500&h=400&fit=crop&auto=format" alt="Accessibility Testing" loading="lazy">
+                    <div class="masonry-overlay">
+                        <h3 class="masonry-title">Accessibility Testing</h3>
+                        <p class="masonry-category">A11y</p>
+                    </div>
+                </div>
+                <div class="masonry-item" data-category="optimization">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=800&fit=crop&auto=format" alt="Performance Metrics" loading="lazy">
+                    <div class="masonry-overlay">
+                        <h3 class="masonry-title">Performance Metrics</h3>
+                        <p class="masonry-category">Optimization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Contact Form -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Build Something Amazing</h2>
+                <p class="section-subtitle">Ready to create exceptional digital experiences together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <a href="mailto:alex.rivera@email.com">alex.rivera@email.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>LinkedIn</h3>
+                        <a href="https://linkedin.com/in/alexrivera" target="_blank">linkedin.com/in/alexrivera</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/alexrivera" target="_blank">github.com/alexrivera</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Location</h3>
+                        <p>San Francisco, CA</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="message">Message</label>
+                        <textarea id="message" name="message" class="form-control" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
